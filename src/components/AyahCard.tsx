@@ -17,6 +17,7 @@ export default function AyahCard({ ayah, surahNumber }: { ayah: AyahTranslation;
     setTimeout(() => setCopied(false), 2000);
   };
 
+  
   if (!isLoaded) return null;
 
   const bookmarked = isBookmarked(surahNumber, ayah.numberInSurah);

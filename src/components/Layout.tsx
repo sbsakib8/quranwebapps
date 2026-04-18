@@ -29,6 +29,7 @@ export default function Layout({ children, title = "Quran Web App" }: { children
               <span className="font-bold text-xl hidden sm:inline-block">The Noble Quran</span>
             </Link>
 
+
             <div className="flex items-center space-x-4">
               <Link href="/search" className="p-2 text-muted-foreground hover:text-foreground hover:bg-secondary rounded-full transition relative group">
                 <Search className="w-5 h-5" />
